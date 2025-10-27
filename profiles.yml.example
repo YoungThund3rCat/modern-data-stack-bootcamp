@@ -1,0 +1,9 @@
+bootcamp:
+  outputs:
+    dev:
+      type: duckdb
+      path: 'bootcamp.duckdb'
+      extensions:
+        - sqlite_scanner
+  target: dev
+

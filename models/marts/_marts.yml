@@ -1,0 +1,6 @@
+version: 2
+
+models:
+  # Students will add their mart models here
+  # Example: dim_customers, fct_orders, etc.
+  

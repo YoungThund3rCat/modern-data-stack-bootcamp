@@ -1,0 +1,50 @@
+version: 2
+
+sources:
+  - name: chinook
+    description: "Chinook sample database"
+    database: chinook
+    schema: main
+    tables:
+      - name: Customer
+        description: "Customer information"
+        columns:
+          - name: CustomerId
+            description: "Primary key"
+          - name: Email
+            description: "Customer email"
+      - name: Invoice
+        description: "Invoice records"
+        columns:
+          - name: InvoiceId
+            description: "Primary key"
+          - name: CustomerId
+            description: "Foreign key to Customer"
+      - name: InvoiceLine
+        description: "Invoice line items"
+      - name: Track
+        description: "Music tracks"
+      - name: Album
+        description: "Music albums"
+      - name: Artist
+        description: "Music artists"
+      - name: Genre
+        description: "Music genres"
+
+models:
+  # Students will add their staging models here
+  # Example structure provided in comments:
+  #
+  # - name: stg_customers
+  #   description: "Staging model for customer data"
+  #   columns:
+  #     - name: customer_id
+  #       description: "Unique customer identifier"
+  #       tests:
+  #         - unique
+  #         - not_null
+  #     - name: email
+  #       description: "Customer email address"
+  #       tests:
+  #         - not_null
+
